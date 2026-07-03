@@ -1,0 +1,6 @@
+{
+  "name": "Ceyvana Spices",
+  "description": "Premium Ceylon Spices ERP & Management platform. Track products, inventory batches, sales invoices, accounting ledgers, and export portfolios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
